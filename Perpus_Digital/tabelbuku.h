@@ -1,4 +1,12 @@
-#ifndef TABELBUKU_H
-#define TABELBUKU_H
+#pragma once
+#include <QVector>
+#include "buku.h"
 
-#endif // TABELBUKU_H
+class QTableWidget;
+class QWidget;
+
+// Membuat tabel 6 kolom (ID, Judul, Pengarang, Kategori, Tahun, Rating)
+QTableWidget *buatTabelBuku(QWidget *parent);
+
+// Mengisi tabel dengan daftar buku
+void isiTabelBuku(QTableWidget *t, const QVector<Buku> &data);
