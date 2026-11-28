@@ -26,4 +26,3 @@ private:
     QLabel *m_lblGraf;
     GrafView *m_view;
 };
-
